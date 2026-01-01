@@ -1,0 +1,9 @@
+local args = {
+    {
+        duration = 7.543120999995153,
+        result = "SUCCESS",
+        insideRatio = 0.8
+    },
+    "ea643837-dbe6-4958-96d7-2a799c555725"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Fishing"):WaitForChild("ToServer"):WaitForChild("ReelFinished"):FireServer(unpack(args))
